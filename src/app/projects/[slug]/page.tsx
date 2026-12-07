@@ -5,6 +5,36 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 
 const projects = [
+
+  {
+    slug: "salonbook",
+    name: "SalonBook",
+    category: "Full-Stack Salon Booking Platform",
+    description:
+      "A full-stack salon booking platform where customers can explore services and book appointments, while administrators manage services, appointments, and users.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://salonbook-client-seven.vercel.app/",
+    githubUrl: "https://github.com/biddut-webdev/salonbook-client",
+    challenges: [
+      "Implementing authentication and role-based access control.",
+      "Connecting the Next.js frontend with the Express.js backend.",
+      "Managing appointments, services, and user data.",
+    ],
+    improvements: [
+      "Add online payment integration.",
+      "Improve appointment scheduling and notifications.",
+      "Enhance dashboard analytics and reporting.",
+    ],
+  },
+
   {
     slug: "fitlog",
     name: "FitLog",
