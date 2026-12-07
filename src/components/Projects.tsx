@@ -8,6 +8,23 @@ import { ArrowUpRight, ExternalLink, X } from "lucide-react";
 
 const projects = [
   {
+    slug: "salonbook",
+    name: "SalonBook",
+    category: "Full-Stack Salon Booking Platform",
+    description:
+      "A full-stack salon booking platform where customers can explore services and book appointments, while administrators manage services, appointments, and users.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "Tailwind CSS",
+    ],
+    image: "/salonbook.PNG",
+  },
+  {
     slug: "fitlog",
     name: "FitLog",
     category: "Fitness Web Application",
@@ -15,15 +32,6 @@ const projects = [
       "A workout tracking application designed to help users explore workouts and manage their fitness activities.",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     image: "/fitlog.PNG",
-  },
-  {
-    slug: "bangla-news-24",
-    name: "Bangla News 24",
-    category: "News Portal",
-    description:
-      "A Bangla news portal that presents news articles in a clean layout with organized content and easy navigation.",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-    image: "/bangla-news-24.PNG",
   },
   {
     slug: "book-vibe",
